@@ -64,13 +64,11 @@ const ayazTurkkan = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=050505&title_color=A78BFA&icon_color=A78BFA&text_color=FFFFFF&rank_icon=github" />
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=midnight-purple&hide_border=true&bg_color=050505&title_color=A78BFA&text_color=FFFFFF" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=midnight-purple&hide_border=true&background=050505&ring=A78BFA&fire=FFFFFF&currStreakLabel=A78BFA" />
+<img src="https://streak-stats.demolab.com?user=ayazwhere&theme=midnight-purple&hide_border=true&background=050505&ring=A78BFA&fire=FFFFFF&currStreakLabel=A78BFA" />
 
 </div>
 
@@ -88,6 +86,6 @@ const ayazTurkkan = {
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=7c3aed&label=PROFİL+ZİYARETÇİLERİ" />
+<img src="https://komarev.com/ghpvc/?username=ayazwhere&style=for-the-badge&color=7c3aed&label=PROFİL+ZİYARETÇİLERİ" />
 
 </div>
