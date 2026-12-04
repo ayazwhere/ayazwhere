@@ -62,19 +62,6 @@ const ayazTurkkan = {
 };
 ```
 
----
-
-<div align="center">
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=YOUR_REPO&theme=midnight-purple&hide_border=true&bg_color=050505" />
-</a>
-
-</div>
-
----
-
-
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=050505&title_color=A78BFA&icon_color=A78BFA&text_color=FFFFFF&rank_icon=github" />
