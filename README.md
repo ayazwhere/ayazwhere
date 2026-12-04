@@ -1,4 +1,4 @@
-```html
+html
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:151515,100:7c3aed&height=240&section=header&text=AYAZ%20T%C3%9CRKKAN&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Fikirlerden%20Altyap%C4%B1lara%20%E2%80%A2%20Koddan%20%C3%9Cr%C3%BCne&descAlignY=60&descSize=18" width="100%" />
@@ -184,4 +184,3 @@ Her projemde yalnızca yeni özellikler eklemeyi değil, sistemin genel yapısı
 <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=7c3aed&label=PROFİL+ZİYARETÇİLERİ" />
 
 </div>
-```
