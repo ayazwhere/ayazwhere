@@ -28,7 +28,6 @@ html
 
 ---
 
-## ⚙️ Geliştirme Yaklaşımım
 
 ```ts
 const ayazTurkkan = {
@@ -65,12 +64,6 @@ const ayazTurkkan = {
 
 ---
 
-## 🚀 Projelerim
-
-Kendi çabamla geliştirdiğim projelerde özellikle Discord altyapıları, web tabanlı sistemler ve yönetim panelleri üzerine çalışıyorum.
-
-Her projemde yalnızca yeni özellikler eklemeyi değil, sistemin genel yapısını daha sağlam, daha düzenli ve daha kullanışlı hale getirmeyi hedefliyorum.
-
 <div align="center">
 
 <a href="https://github.com/YOUR_USERNAME">
@@ -81,7 +74,6 @@ Her projemde yalnızca yeni özellikler eklemeyi değil, sistemin genel yapısı
 
 ---
 
-## 📊 GitHub İstatistiklerim
 
 <div align="center">
 
@@ -97,14 +89,6 @@ Her projemde yalnızca yeni özellikler eklemeyi değil, sistemin genel yapısı
 
 ---
 
-## 🐍 Katkı Grafiğim
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
-</div>
-
 ---
 
 <div align="center">
@@ -112,8 +96,6 @@ Her projemde yalnızca yeni özellikler eklemeyi değil, sistemin genel yapısı
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:151515,100:050505&height=140&section=footer" width="100%" />
 
 ### "Hayal ettiğim sistemleri, kendi emeğimle gerçeğe dönüştürüyorum."
-
-**Ayaz Türkkan**
 
 <sub>20 Yaşında · Yazılım Geliştirici · Sistem Üreticisi</sub>
 
