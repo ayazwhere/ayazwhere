@@ -72,10 +72,6 @@ const ayazTurkkan = {
 
 </div>
 
----
-
----
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:151515,100:050505&height=140&section=footer" width="100%" />
