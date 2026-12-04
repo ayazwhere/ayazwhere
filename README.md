@@ -12,11 +12,6 @@ html
 <img src="https://img.shields.io/badge/SOFTWARE%20DEVELOPMENT-7C3AED?style=for-the-badge&labelColor=050505" />
 
 </div>
-
----
-
-## 💻 Teknolojiler
-
 <div align="center">
 
 ### En Güçlü Olduğum Teknolojiler
